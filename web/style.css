@@ -1,0 +1,154 @@
+ html{
+                background-color: rgb(40, 40, 40);
+            }
+h1{
+    font-size: xx-large;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+h3{
+    font-size: x-large;
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    
+}
+
+.people-voice {
+  position: absolute;
+  padding-top: 50px;
+  padding-left: 200px;
+  height: 65%;
+  display: grid;
+  grid-template-columns: repeat(45, 4px);
+  grid-gap: 14px;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.people-voice span {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(black 5%, purple, cyan, lime, cyan, purple, #201c26 85%);
+  animation: bounce-001 900ms ease-in infinite;
+  justify-content: center;
+align-content: center;
+
+}
+
+/* Staggered animation delays for 45 spans */
+.people-voice span:nth-child(1) { animation-delay: 50ms; }
+.people-voice span:nth-child(2) { animation-delay: 100ms; }
+.people-voice span:nth-child(3) { animation-delay: 150ms; }
+.people-voice span:nth-child(4) { animation-delay: 200ms; }
+.people-voice span:nth-child(5) { animation-delay: 250ms; }
+.people-voice span:nth-child(6) { animation-delay: 300ms; }
+.people-voice span:nth-child(7) { animation-delay: 350ms; }
+.people-voice span:nth-child(8) { animation-delay: 400ms; }
+.people-voice span:nth-child(9) { animation-delay: 450ms; }
+.people-voice span:nth-child(10) { animation-delay: 500ms; }
+.people-voice span:nth-child(11) { animation-delay: 550ms; }
+.people-voice span:nth-child(12) { animation-delay: 600ms; }
+.people-voice span:nth-child(13) { animation-delay: 650ms; }
+.people-voice span:nth-child(14) { animation-delay: 700ms; }
+.people-voice span:nth-child(15) { animation-delay: 750ms; }
+.people-voice span:nth-child(16) { animation-delay: 800ms; }
+.people-voice span:nth-child(17) { animation-delay: 850ms; }
+.people-voice span:nth-child(18) { animation-delay: 900ms; }
+.people-voice span:nth-child(19) { animation-delay: 950ms; }
+.people-voice span:nth-child(20) { animation-delay: 1000ms; }
+.people-voice span:nth-child(21) { animation-delay: 1050ms; }
+.people-voice span:nth-child(22) { animation-delay: 1100ms; }
+.people-voice span:nth-child(23) { animation-delay: 1150ms; }
+.people-voice span:nth-child(24) { animation-delay: 1200ms; }
+.people-voice span:nth-child(25) { animation-delay: 1250ms; }
+.people-voice span:nth-child(26) { animation-delay: 1300ms; }
+.people-voice span:nth-child(27) { animation-delay: 1350ms; }
+.people-voice span:nth-child(28) { animation-delay: 1400ms; }
+.people-voice span:nth-child(29) { animation-delay: 1450ms; }
+.people-voice span:nth-child(30) { animation-delay: 1500ms; }
+.people-voice span:nth-child(31) { animation-delay: 1550ms; }
+.people-voice span:nth-child(32) { animation-delay: 1600ms; }
+.people-voice span:nth-child(33) { animation-delay: 1650ms; }
+.people-voice span:nth-child(34) { animation-delay: 1700ms; }
+.people-voice span:nth-child(35) { animation-delay: 1750ms; }
+.people-voice span:nth-child(36) { animation-delay: 1800ms; }
+.people-voice span:nth-child(37) { animation-delay: 1850ms; }
+.people-voice span:nth-child(38) { animation-delay: 1900ms; }
+.people-voice span:nth-child(39) { animation-delay: 1950ms; }
+.people-voice span:nth-child(40) { animation-delay: 2000ms; }
+.people-voice span:nth-child(41) { animation-delay: 2050ms; }
+.people-voice span:nth-child(42) { animation-delay: 2100ms; }
+.people-voice span:nth-child(43) { animation-delay: 2150ms; }
+.people-voice span:nth-child(44) { animation-delay: 2200ms; }
+
+
+/* Alternate animation styles */
+.people-voice span:nth-child(3n) {
+  animation-name: bounce-002;
+  animation-timing-function: ease-out;
+}
+.people-voice span:nth-child(2*n) {
+  animation-name: bounce-003;
+  animation-timing-function: linear;
+}
+
+/* Visual overlay */
+.people-voice:after {
+  position: absolute;
+  z-index: 3;
+  content: "";
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.25;
+  background: url("overlay.png") no-repeat 50% 50%;
+}
+
+/* Background radial glow */
+.people-voice:before {
+  position: absolute;
+  content: "";
+  top: 20%;
+  left: -15%;
+  right: -15%;
+  bottom: 20%;
+  background: radial-gradient(red, cyan, purple, #201c26 55%);
+  transform: scale(0.5);
+  opacity: 0.2;
+  z-index: 1;
+}
+
+/* Keyframes for bounce animations */
+@keyframes bounce-001 {
+  0%, 100% {
+    height: 100%;
+  }
+  50% {
+    height: 50%;
+  }
+}
+
+@keyframes bounce-002 {
+  0%, 100% {
+    height: 100%;
+  }
+  80% {
+    height: 30%;
+  }
+}
+
+@keyframes bounce-003 {
+  0%, 100% {
+    height: 80%;
+  }
+  30% {
+    height: 20%;
+  }
+}
+
